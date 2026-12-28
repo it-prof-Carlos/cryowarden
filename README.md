@@ -14,14 +14,15 @@ pytest -q
 ```bash
 python -m cryowarden.cli
 ```
-<img width="695" height="381" alt="Captura de pantalla 2026-12-28 013017" src="https://github.com/user-attachments/assets/29249250-251a-4f13-b127-e87f7193ca94" />
+<img width="177" height="255" alt="image" src="https://github.com/user-attachments/assets/72ba16f4-4cc5-4b51-ac33-583974fafa20" />
+
 
 
 ## Panel web
 ```bash
 python -m cryowarden.app    # abrir http://127.0.0.1:8000
 ```
-<img width="552" height="415" alt="image" src="https://github.com/user-attachments/assets/5dab8a53-a4cb-42a9-9c35-f2ae2a0cec07" />
+<img width="560" height="423" alt="image" src="https://github.com/user-attachments/assets/eb155882-3ca8-431e-a698-41b0fe0a0a76" />
 
 
 Estado: v0.2. El conector usa HTTP real contra un sistema **ficticio** local. La identidad (código ligado a la orden y biometría sintética) es **simulada**: el dispositivo y la persona se emulan en el mismo programa. No conectar a sistemas reales ni exponer el panel a una red.
